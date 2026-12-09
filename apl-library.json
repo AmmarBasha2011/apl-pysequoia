@@ -1,20 +1,20 @@
 {
-  "name": "pysequoia",
-  "package": "pysequoia",
-  "version": "1.0.0",
-  "title": "مكتبة pysequoia — مكتبة pysequoia للغة APL للغة APL",
-  "description": "مكتبة pysequoia للغة APL. كلمات عربية للغة APL تلف حزمة pysequoia.",
-  "entry": "pysequoia_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pysequoia"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysequoia"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysequoia"
+ "name": "pysequoia",
+ "package": "pysequoia",
+ "version": "1.0.0",
+ "title": "مكتبة pysequoia للغة APL",
+ "description": "مكتبة pysequoia للغة APL. كلمات عربية للغة APL تلف حزمة pysequoia.",
+ "entry": "pysequoia_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pysequoia"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysequoia"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysequoia"
 }
