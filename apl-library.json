@@ -3,7 +3,7 @@
  "package": "pysequoia",
  "version": "1.0.0",
  "title": "مكتبة pysequoia للغة APL",
- "description": "مكتبة pysequoia للغة APL. كلمات عربية للغة APL تلف حزمة pysequoia.",
+ "description": "تشفير OpenPGP وتوقيعه بأسماء عربية: المفاتيح والتوقيع وفكّ التشفير.",
  "entry": "pysequoia_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
